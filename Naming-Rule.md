@@ -2,8 +2,8 @@
 
 ## 파일명
 ```
-파일 이름은 PascalCase를 사용합니다. 용도에 따라 단수, 복수 취급합니다.
-ex) File.tsx, Files.tsx
+파일 이름은 CamelCase를 사용합니다. 용도에 따라 단수, 복수 취급합니다.
+ex) file.tsx, files.tsx
 ```
 
 ## 변수 & 함수명
